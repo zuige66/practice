@@ -1,0 +1,4 @@
+﻿  1-2.c
+D:\develop\vs2022\practice\1-2.c(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+D:\develop\vs2022\practice\1-2.c(2,9): warning C4695: #pragma execution_character_set: 'gbk' 不是受支持的参数: 当前仅支持“UTF-8”
+  kaoshi2.vcxproj -> D:\develop\vs2022\practice\kaoshi2\x64\Debug\kaoshi2.exe
